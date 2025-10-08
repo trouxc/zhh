@@ -1,0 +1,5 @@
+{
+  "name": "AI Seminar Generator",
+  "description": "An AI-powered tool that generates a complete, professional seminar structure from a simple topic description, ready to be downloaded as a PDF.",
+  "requestFramePermissions": []
+}
